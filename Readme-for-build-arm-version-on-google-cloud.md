@@ -3,11 +3,9 @@
 
 # prepare chef on Ubuntu 16.04:
 
-`sudo apt-get update`
-
-`sudo apt-get -y install curl`
-
-`curl https://omnitruck.chef.io/install.sh | sudo bash -s -- -P chefdk -c stable -v 2.4.17`
+`sudo apt-get update
+sudo apt-get -y install curl
+curl https://omnitruck.chef.io/install.sh | sudo bash -s -- -P chefdk -c stable -v 2.4.17`
 
 # run cookbook
 `sudo chef-client --local-mode jailhouse-arm.rb`
